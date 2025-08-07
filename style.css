@@ -1,0 +1,93 @@
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+#container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+#answerBox{
+    width: 442.5px;
+    height: 462.5px;
+    background-color: #242738;
+    padding-top: 57.5px;
+    padding-left: 57.5px;
+    border-radius: 50%;
+    color: black;
+}
+
+#answerBox div{
+    width: 270px;
+    height: 230px;
+    background-color: white;
+    border-radius: 50%;
+    border: 57.5px solid #30344b;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: sans-serif;
+    padding-top: 60px;
+}
+
+#answerBox div h3{
+    font-size: 20px;
+}
+
+#textBox{
+    display: inline;
+}
+
+#textBox #text{
+    width: 270px;
+    height: 55px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: 20px;
+    margin-top: 30px;
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+    border: none;
+}
+
+#textBox #btn{
+    width: 100px;
+    height: 57px;
+    font-size: 18px;
+    font-weight: bold;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+    border: none;
+}
+
+/* #answerBox div{
+    width: 225px;
+    height: 240px;
+    padding-left: 45px;
+    padding-top: 50px;
+} */
+
+/* #answerBox div h3{
+    text-align: center;
+    width: 180px;
+    height: 190px;
+    font-size: 20px;
+} */
+
+.font{
+    text-align: center;
+    width: 180px;
+    height: 190px;
+    font-size: 20px;
+}
+#btn{
+    background-color: cyan;
+}
